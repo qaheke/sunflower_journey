@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sunflower Journey</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#ffffff,#f4f8ff);
+color:#333;
+line-height:1.7;
+scroll-behavior:smooth;
+}
+
+/* HERO SECTION */
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+url("kids-group.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+header div{
+backdrop-filter: blur(10px);
+background:rgba(255,255,255,0.1);
+padding:50px;
+border-radius:15px;
+box-shadow:0 10px 40px rgba(0,0,0,0.4);
+animation:fadeIn 1.5s ease;
+}
+
+header h1{
+font-size:65px;
+letter-spacing:2px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+opacity:0.95;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:linear-gradient(45deg,#ffcc00,#ff8800);
+color:#000;
+font-weight:bold;
+text-decoration:none;
+border-radius:30px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* SECTIONS */
+
+section{
+padding:90px 10%;
+max-width:1200px;
+margin:auto;
+text-align:center;
+}
+
+h2{
+font-size:40px;
+margin-bottom:20px;
+position:relative;
+}
+
+h2::after{
+content:"";
+width:80px;
+height:4px;
+background:#ffb400;
+display:block;
+margin:10px auto;
+border-radius:3px;
+}
+
+/* ABOUT */
+
+.about{
+background:#f8fbff;
+border-radius:10px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+transition:0.4s;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover{
+transform:scale(1.07) rotate(1deg);
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* PROGRAM */
+
+.program{
+background:linear-gradient(135deg,#fff7cc,#ffe680);
+border-radius:12px;
+}
+
+/* FOOTER */
+
+.footer{
+background:#111;
+color:#ccc;
+text-align:center;
+padding:50px;
+margin-top:60px;
+}
+
+.footer p{
+margin:5px 0;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:42px;
+}
+
+header p{
+font-size:18px;
+}
+
+section{
+padding:70px 8%;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div>
+<h1>Sunflower Journey</h1>
+<p>Arts Development Project</p>
+<p>Talent Development through Arts, Education & Dance</p>
+<p><strong>Founded by Hillary</strong></p>
+</div>
+</header>
+
+<section class="about">
+
+<h2>About the Project</h2>
+
+<p>
+Sunflower Journey is an arts development initiative dedicated to empowering young people through creativity, education, and movement.
+Through drawing, dance, storytelling and mentorship, we help children discover their talents and build confidence.
+</p>
+
+</section>
+
+<section>
+
+<h2>Creativity & Learning</h2>
+
+<div class="gallery">
+
+<img src="chalk-art1.jpg">
+<img src="chalk-art2.jpg">
+<img src="family.jpg">
+
+</div>
+
+</section>
+
+<section class="program">
+
+<h2>Youth Dance Programs</h2>
+
+<p>
+Dance is a powerful tool for expression, teamwork and leadership.
+Our youth dance programs help young people build confidence while developing their artistic talents.
+</p>
+
+<div class="gallery">
+
+<img src="dance-group.jpg">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Vision</h2>
+
+<p>
+We believe every child has a unique gift waiting to grow.
+Sunflower Journey provides a safe space where creativity, culture and education come together to nurture future leaders.
+</p>
+
+</section>
+
+<div class="footer">
+
+<p>Sunflower Journey Arts Development Project</p>
+<p>Created by Hillary</p>
+
+</div>
+
+</body>
+</html>
